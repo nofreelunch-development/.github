@@ -1,6 +1,6 @@
 <div align="center">
 
-# NoFreeLunch Devs
+# NoFreeLunch Devs Ltd.
 
 **Software company building mobile and web apps.**
 
